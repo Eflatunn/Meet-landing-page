@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+  <title>Frontend Mentor | Meet landing page</title>
+  <style>
+    * {margin: 0; padding: 0; box-sizing: border-box;}
+
+    body {
+      font-family: sans-serif;
+      color: #333;
+    }
+
+    /* MOBILE FIRST - Varsayılan stiller mobil için */
+    #anadiv1 {
+      display: flex;
+      flex-direction: column;
+      background-color: white;
+      min-height: 100vh;
+      width: 100%;
+      text-align: center;
+    }
+
+    #logo-div {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      margin-top: 50px;
+    }
+
+    #logo-div img {
+      width: 150px;
+    }
+
+    #hero-div {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-top: 60px;
+      width: 100%;
+    }
+
+    #hero-div img {
+      width: 100%;
+      max-width: 400px;
+      margin-bottom: 40px;
+    }
+
+    #hero-text {
+      padding: 0 20px;
+    }
+
+    #hero-text > p:nth-child(1) {
+      font-size: 2.5rem;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    #hero-text > p:nth-child(2) {
+      color: grey;
+      font-size: 1.1rem;
+      margin-top: 20px;
+      line-height: 1.6;
+    }
+
+    #butonlar {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      margin-top: 40px;
+      align-items: center;
+    }
+
+    #butonlar > p {
+      padding: 15px 30px;
+      border-radius: 30px;
+      font-weight: 600;
+      width: 80%;
+      max-width: 300px;
+    }
+
+    #butonlar > p:nth-child(1) {
+      background-color: #4d95a9;
+      color: white;
+    }
+
+    #butonlar > p:nth-child(2) {
+      background-color: #855fad;
+      color: white;
+    }
+
+    .buton span {
+      color: #75c5d8;
+    }
+
+    #anadiv2 {
+      min-height: 100vh;
+      width: 100%;
+      text-align: center;
+    }
+
+    #img-div2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      padding: 60px 20px 0;
+    }
+
+    #img-div2 img {
+      border-radius: 10px;
+      width: 100%;
+    }
+
+    #text-div2 {
+      padding: 40px 20px;
+    }
+
+    #text-div2 p:nth-child(1){
+      color: #4d95a9;
+      font-weight: 700;
+      letter-spacing: 2px;
+      font-size: 1rem;
+      text-transform: uppercase;
+    }
+
+    #text-div2 p:nth-child(2){
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-top: 20px;
+      line-height: 1.2;
+    }
+
+    #text-div2 p:nth-child(3){
+      margin-top: 30px;
+      color: grey;
+      line-height: 1.6;
+      font-size: 1.1rem;
+    }
+
+    #footer {
+      background: linear-gradient(rgba(77,149,169,0.85), rgba(77,149,169,0.85)),
+                  url('/starter-code/assets/desktop/image-footer.jpg');
+      background-size: cover;
+      background-position: center;
+      min-height: 50vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+    }
+
+    #footer-text {
+      padding: 40px 20px;
+      max-width: 500px;
+    }
+
+    #footer-text p:nth-child(1) {
+      font-size: 2.5rem;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    #footer-text p:nth-child(2) {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin-bottom: 40px;
+    }
+
+    #footer-text p:nth-child(3) {
+      padding: 15px 30px;
+      background-color: #855fad;
+      border-radius: 30px;
+      font-weight: 700;
+      display: inline-block;
+    }
+
+    #footer-text p:nth-child(3) span {
+      color: #c8a3f1;
+    }
+
+    /* TABLET & DESKTOP - 768px ve üstü */
+    @media (min-width: 768px) {
+      #logo-div {
+        margin-top: 80px;
+      }
+
+      #logo-div img {
+        width: auto;
+      }
+
+      #hero-div {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 40px;
+        overflow: hidden; /* Resimlerin taşması için */
+      }
+
+      #hero-div img {
+        width: 40%;
+        max-width: none;
+        margin-bottom: 0;
+      }
+
+      #hero-div img:first-child {
+        margin-left: -10%; /* Sol resim taşsın */
+      }
+
+      #hero-div img:last-child {
+        margin-right: -10%; /* Sağ resim taşsın */
+      }
+
+      #hero-text {
+        padding: 0 60px;
+      }
+
+      #hero-text > p:nth-child(1) {
+        font-size: 4rem;
+      }
+
+      #hero-text > p:nth-child(2) {
+        font-size: 1.3rem;
+      }
+
+      #butonlar {
+        flex-direction: row;
+        justify-content: center;
+      }
+
+      #butonlar > p {
+        width: auto;
+      }
+
+      #img-div2 {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 30px;
+        padding-top: 120px;
+      }
+
+      #img-div2 img {
+        width: 250px;
+      }
+
+      #text-div2 p:nth-child(2){
+        font-size: 3rem;
+      }
+
+      #footer {
+        min-height: 34vh;
+      }
+
+      #footer-text p:nth-child(1) {
+        font-size: 3rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="anadiv1">
+    <div id="logo-div"><img src="/starter-code/assets/logo.svg" alt="Meet Logo"></div>
+
+    <div id="hero-div">
+      <img src="/starter-code/assets/desktop/image-hero-left.png" alt="Hero Left">
+      <div id="hero-text">
+        <p>Group Chat <br>for Everyone</p>
+        <p>Meet makes it easy to connect with others face-to-<br>face virtually and collaborate across any device.</p>
+        <div id="butonlar">
+          <p class="buton">Download <span>v1.3</span></p>
+          <p class="buton">What is it?</p>
+        </div>
+      </div>
+      <img src="/starter-code/assets/desktop/image-hero-right.png" alt="Hero Right">
+    </div>    
+  </div>
+
+  <div id="anadiv2">
+      <div id="img-div2">
+        <img src="/starter-code/assets/desktop/image-woman-in-videocall.jpg" alt="">
+        <img src="/starter-code/assets/desktop/image-women-videochatting.jpg" alt="">
+        <img src="/starter-code/assets/desktop/image-men-in-meeting.jpg" alt="">
+        <img src="/starter-code/assets/desktop/image-man-texting.jpg" alt="">
+      </div>
+      <div id="text-div2">
+        <p>BUILT FOR MODERN USE</p>
+        <p>Smarter meetings, all <br>in one place</p>
+        <p>Send messages, share files, show your screen, and record your <br>meetings - all in one workspace. Control who can join with invite-<br>only team access, data encryption, and data export.</p>
+      </div>
+  </div>
+
+  <div id="footer">
+    <div id="footer-text">
+      <p>Experience more <br>Together</p>
+      <p>Stay connected with reliable HD meetings <br>and unlimited one-on-one and group video <br>sessions.</p>
+      <p>Download <span>v1.3</span></p>
+    </div>
+  </div>
+</body>
+</html>

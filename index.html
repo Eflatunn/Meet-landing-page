@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+  <title>Frontend Mentor | Meet landing page</title>
+  <style>
+    * {margin: 0; padding: 0; box-sizing: border-box;}
+
+    #anadiv1 {
+      display: flex;
+      flex-direction: column;
+      background-color: white;
+      height: 100vh;
+      width: 100%;
+    }
+
+    #logo-div {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      height: fit-content;
+      margin-top: 100px;
+    }
+
+    #hero-div {
+      display: flex;
+      flex-direction: row;
+      margin-top: 100px;
+      width: 100%;
+      justify-content: space-between;
+      text-align: center;
+    }
+    
+    #hero-text > p:nth-child(1) {
+      font-size: 4rem;
+      font-family: sans-serif;
+      font-weight: 700;
+    }
+    #hero-text > p:nth-child(2) {
+      color: grey;
+      font-size: 1.3rem;
+      font-family: sans-serif;
+      margin-top: 25px;
+    }
+    #butonlar {
+      display: flex;
+      flex-direction: row;
+      text-align: center;
+      margin-top: 30px;
+      gap: 20px;
+      justify-content: center;
+      color: white;
+      font-family: sans-serif;
+    }
+    #butonlar > p:nth-child(1) {
+      padding: 15px 25px;
+      background-color: #4d95a9;
+      font-size: 1rem;
+      border-radius: 30px;
+      font-weight: 600;
+    }
+    #butonlar > p:nth-child(2) {
+      background-color: #855fad;
+      padding: 15px 25px;
+      font-size: 1rem;
+      border-radius: 30px;
+      font-weight: 600;
+    }
+    .buton span {
+      color: #75c5d8;
+    }
+
+    #anadiv2 {
+      height: 100vh;
+      max-height: 100vh;
+      width: 100%;
+    }
+    #img-div2 {
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      gap: 30px;
+      padding-top: 120px;
+    }
+    #img-div2 img {
+      border-radius: 10px;
+      width: 250px;
+    }
+    #text-div2 {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-family: sans-serif;
+    }
+    #text-div2 p:nth-child(1){
+      color: #4d95a9;
+      margin-top: 90px;
+      font-weight: 750;
+      letter-spacing: 1px;
+      font-size: 1.1rem;
+    }
+    #text-div2 p:nth-child(2){
+      font-size: 3rem;
+      font-weight: 700;
+      margin-top: 10px;
+      text-align: center;
+    }
+    #text-div2 p:nth-child(3){
+      margin-top: 30px;
+      color: grey;
+      text-align: center;
+    }
+
+    #footer {
+      background-image: linear-gradient(rgba(77,149,169,0.85), rgba(77,149,169,0.85)), url('/starter-code/assets/desktop/image-footer.jpg');
+      height: 34vh;
+      width: 100%;
+      background-size: cover;
+      background-position: center;
+    }
+    #footer-text {
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      align-items: center;
+      gap: 200px;
+      font-family: sans-serif;
+      height: 100%;
+    }
+    #footer-text p:nth-child(1) {
+      font-size: 3rem;
+      color: white;
+      font-weight: 700;
+    }
+    #footer-text p:nth-child(2) {
+      color: white;
+    }
+    #footer-text p:nth-child(3) {
+      padding: 15px 25px;
+      background-color: #855fad;
+      color: white;
+      border-radius: 30px;
+      font-weight: 700;
+    }
+    #footer-text p:nth-child(3) span {
+      color: #c8a3f1;
+    }
+
+    @media (max-width: 468px) {
+      #anadiv1 {flex-direction: column; height: fit-content;}
+      #hero-div {flex-direction: column; margin-top: 50px;}
+      #hero-div img:nth-child(3) {margin-top: 30px;}
+      #hero-text {margin-top: 20px;}
+      #butonlar {flex-direction: column; width: 100%; justify-content: center; align-items: center; font-size: 1.5rem;}
+
+      #img-div2 { flex-direction: row; justify-content: center; max-width: 100vw; padding-top: 60px; flex-wrap: wrap;}
+      #img-div2 img{width: 150px;}
+      #text-div2 p:nth-child(3){padding: 0 20px;}
+      #text-div2 {height: fit-content;}
+      #anadiv2 {height: fit-content; max-height: unset; margin-bottom: 20px;}
+
+      #footer-text {flex-direction: column; gap: 20px; text-align: center;}
+      #footer {height: fit-content;}
+      #footer-text p:nth-child(3) {margin-bottom: 30px;}
+      #footer-text p:nth-child(1) {margin-top: 30px;}
+    }
+    
+  </style>
+</head>
+<body>
+  <div id="anadiv1">
+    <div id="logo-div"><img src="/starter-code/assets/logo.svg" alt=""></div>
+
+    <div id="hero-div">
+      <img src="/starter-code/assets/desktop/image-hero-left.png" alt="">
+      <div id="hero-text">
+        <p>Group Chat <br>for Everyone</p>
+        <p>Meet makes it easy to connect with others face-to-<br>face virtually and collaborate across any device.</p>
+        <div id="butonlar">
+          <p class="buton">Download <span>v1.3</span></p>
+          <p class="buton">What is it?</p>
+        </div>
+      </div>
+      <img src="/starter-code/assets/desktop/image-hero-right.png" alt="">
+    </div>    
+  </div>
+
+  <div id="anadiv2">
+      <div id="img-div2">
+        <img src="/starter-code/assets/desktop/image-woman-in-videocall.jpg" alt="">
+        <img src="/starter-code/assets/desktop/image-women-videochatting.jpg" alt="">
+        <img src="/starter-code/assets/desktop/image-men-in-meeting.jpg" alt="">
+        <img src="/starter-code/assets/desktop/image-man-texting.jpg" alt="">
+      </div>
+      <div id="text-div2">
+        <p>BUILT FOR MODERN USE</p>
+        <P>Smarter meetings, all <br>in one place</P>
+        <p>Send messages, share files, show your screen, and record your <br>meetings - all in one workspace. Control who can join with invite-<br>only team access, data encryption, and data export.</p>
+      </div>
+  </div>
+
+  <div id="footer">
+    <div id="footer-text">
+      <p>Experience more <br>Together</p>
+      <p>Stay connected with reliable HD meetings <br>and unlimited one-on-one and group video <br>sessions.</p>
+      <p>Download <span>v1.3</span></p>
+    </div>
+  </div>
+</body>
+</html>
